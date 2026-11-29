@@ -13,3 +13,32 @@ body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   padding: 0;
   font-weight: normal;
 }
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr 1fr 2fr 1fr;
+}
+header {
+   grid-row: 1 / 2;
+   grid-column: 1 / 3;
+}
+
+nav {
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+}
+article {
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column: 2 / 3;
+}
+.sidebar {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row: 2 / 4;
+}
+footer {
+    grid-row: 4 / 5;
+    grid-column: 1 / 3;
+}
