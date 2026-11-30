@@ -30,6 +30,7 @@ header {
    border-radius: 10px;
    background-color: rgb(34, 82, 34);
    text-align: center;
+   font-weight: bold;
 }
 
 nav {
@@ -37,12 +38,14 @@ nav {
     grid-column: 2 / 3;
     text-align: center;
     background-color: rgb(25, 25, 148);
+    font-weight: bold;
 }
 article {
     grid-row-start: 3;
     grid-row-end: 4;
     grid-column: 2 / 3;
     background-color: purple;
+    /* font-weight: bold; */
 }
 .sidebar {
     grid-column-start: 1;
@@ -50,10 +53,22 @@ article {
     grid-row: 2 / 4;
     background-color: rgb(12, 12, 49);
     text-align: center;
+    font-weight: bold;
 }
 footer {
     grid-row: 4 / 5;
     grid-column: 1 / 3;
     background-color: rgb(13, 13, 13);
     text-align: center;
+    font-weight: bold;
+}
+.article-title {
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+}
+p {
+    letter-spacing: 1px;
+    line-height: 1.5;
+    margin-left: 5px;
 }
