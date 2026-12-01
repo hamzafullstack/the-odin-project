@@ -31,3 +31,10 @@ p {
 img {
   height: 60px;
 }
+
+/* The HTML is pretty straight forward, and css being is used that isn't related to the lessson so you can understand why it is being used..
+
+resize: both; allows user to resize the container by clicking and dragging from the bottom right corner..
+
+we used overflow auto; to enable scrolling if we resize the container to be smaller than our grid can accommodate.
+*/
