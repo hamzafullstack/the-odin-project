@@ -54,3 +54,25 @@ repeat() is a css function available to the CSS grid template properties that al
   grid-template-rows: repeat(2, 150px);
   grid-template-columns: repeat(5, 150px);
 }
+
+/* fractional units  */
+/* we can make our grid tracks dynamic. dynamic in this context means "flexible" or responsive in some way. the opposite of dynamic is static..
+the most basic way to make our grid items dynamic is by using fractional units also known as fr.
+
+The fr unit is a way of distributing whatever remaining space is left in the grid. 
+*/
+/* using fr unit. */
+.grid-container {
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(5, 1fr);
+}
+/* 
+notice: how all of our grid items now fill up the entire width and height of the grid? neat right?
+we can also tell our grid items to distribute the remaining space disproportionately..
+
+*/
+
+.example-grid {
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 2fr) repeat(3, 1fr);
+}
