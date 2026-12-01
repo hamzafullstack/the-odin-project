@@ -3,3 +3,31 @@
 lets set up a grid with fiv columns and two rows and apply some styling so everything is easy to see...
 
 */
+
+.grid-container {
+    resize: both;
+    overflow: auto;
+    display: grid;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid grey;
+    background-color: navy;
+    grid-template-rows: 150px 150px;
+    grid-template-columns: 150px 150px 150px 150px 150px;
+}
+
+.grid-item {
+    background-color: #444;
+    text-align: center;
+    color: #ddd;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 12px;
+    font-size: 0.5rem;
+}
+p {
+  margin: 12px auto 24px;
+}
+
+img {
+  height: 60px;
+}
