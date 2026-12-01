@@ -42,3 +42,15 @@ we used overflow auto; to enable scrolling if we resize the container to be smal
 /* Repeat.
 repeat() is a css function available to the CSS grid template properties that allows us to define a number of rows or columns and the size we want them to be without having to manually type out each individual track's size.
 */
+
+/* without repeat function - normal example */
+.grid-container {
+  grid-template-rows: 150px 150px;
+  grid-template-columns: 150px 150px 150px 150px 150px;
+}
+
+/* rewritten as:  with repeat() function  */
+.grid-container {
+  grid-template-rows: repeat(2, 150px);
+  grid-template-columns: repeat(5, 150px);
+}
