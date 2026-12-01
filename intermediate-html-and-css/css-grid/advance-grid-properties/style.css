@@ -38,3 +38,7 @@ resize: both; allows user to resize the container by clicking and dragging from 
 
 we used overflow auto; to enable scrolling if we resize the container to be smaller than our grid can accommodate.
 */
+
+/* Repeat.
+repeat() is a css function available to the CSS grid template properties that allows us to define a number of rows or columns and the size we want them to be without having to manually type out each individual track's size.
+*/
