@@ -4,3 +4,11 @@ The min-content sizing keyword represents the minimum intrinsic size of an eleme
 
 the interpolate-size property and calc-size() function can be used to enable animations to and from min-content..
 */
+
+/* Sizing boxes with min-content */
+.item {
+    width: min-content;
+    background-color: blueviolet;
+    padding: 5px;
+    margin-bottom: 1em;
+}
