@@ -12,3 +12,19 @@ the interpolate-size property and calc-size() function can be used to enable ani
     padding: 5px;
     margin-bottom: 1em;
 }
+
+/* Sizing grid columns with min-content */
+#container {
+    display: grid;
+    grid-template-columns: min-content min-content 1fr;
+    grid-gap: 5px;
+    box-sizing: border-box;
+    height: 200px;
+    width: 100%;
+    background-color: olivedrab;
+    padding: 10px;
+}
+#container > div {
+    background-color: azure;
+    padding: 5px;
+}
