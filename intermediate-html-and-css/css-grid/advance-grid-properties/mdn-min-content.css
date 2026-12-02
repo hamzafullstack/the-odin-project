@@ -1,0 +1,6 @@
+/* Min-content CSS Keyword... */
+/* 
+The min-content sizing keyword represents the minimum intrinsic size of an element. The keyword shrinks the element to the smallest possible size without causing avoidable overflow of its content.. for text content this keyword causes the content to wrap at every opportunity such as spaces between words and tne element will be only as wide as the longest word.
+
+the interpolate-size property and calc-size() function can be used to enable animations to and from min-content..
+*/
