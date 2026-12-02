@@ -115,3 +115,25 @@ in this case, the grid row size will be calculated from the values 200px and 50%
 
 Conversely, the grid column size will be calculated based on the larger of the two values 120px and 15% of the grid container’s width. In doing so, we are essentially setting a minimum width of our grid column size at 120px.
 */
+
+/* dynamic minimum and maximum sizes
+minmax() is a css function that is specifically used with grid. it can only be used with the following properties..
+grid-template-columns
+grid-template-rows
+grid-auto-columns
+grid-auto-rows
+
+it is a relatively straightforword function that only takes in two arguments:
+1-: The minimum size the grid track can be.
+2-: The maximum size the grid track can be.
+
+*/
+
+.example-grid {
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(5, minmax(150px 200px));
+}
+/* 
+with our grid-template-columns set with minmax() values, each grid item's width will grow and shrink with the container as it resizes horizontally.
+however as the grid shrinks the column tracks will stop shrinking at 150px and as the grid grows they will stop growing at 200px.
+*/
