@@ -106,7 +106,6 @@ Of course, it’s silly to give these functions static units because the calcula
 */
 
 .example-min-max {
-  /* Recommanded */
   grid-template-rows: repeat(2, min(200px, 50%));
   grid-template-columns: repeat(5, max(120px, 15%));
 }
@@ -136,4 +135,43 @@ it is a relatively straightforword function that only takes in two arguments:
 /* 
 with our grid-template-columns set with minmax() values, each grid item's width will grow and shrink with the container as it resizes horizontally.
 however as the grid shrinks the column tracks will stop shrinking at 150px and as the grid grows they will stop growing at 200px.
+*/
+
+/* Clamp()
+unlike minmax, clamp() is a CSS function that can be used anywhere not just within grid container. as with min and max()
+
+The syntax is as follows:
+clamp(minimum-size, ideal-size, maximum-size)
+
+What this does is allow our item to resize itself until it reaches one of the minimum or maximum threshold values.
+
+since clamp()'s purpose is to create a flexibly sized track with constraints, we want to use a dynamic value for the ideal size argument, and typically a static size for the minimum and maximum size, although it is possible to use a dynamic value here too.
+
+*/
+
+.non-grid-example {
+  width: clamp(500px, 80%, 1000px);
+}
+/* 
+will render with a width equal to 80% of it's parent's width. unless that number is lower than 500px or higher than 1000px in which case it will use those numbers as it's width...
+*/
+
+/* okay back to grid */
+.grid-example {
+  grid-template-columns: repeat(5, clamp(150px, 20%, 200px));
+}
+
+.grid-example-two {
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(5, clamp(150px, 20%, 200px));
+}
+/* applying it main container which i'm using for practice.. */
+.grid-container {
+    grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(5, clamp(150px, 20%, 200px));
+}
+
+/* Notice: how the tracks stay at 20% of the width of the container untill they hit the minimum or maximum thresholds?
+
+using clamp and minmax() are fantastic method for making grid more responsive while ensuring we dont hit critical breakpoints that make our website look bad.
 */
