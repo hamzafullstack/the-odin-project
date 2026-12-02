@@ -87,3 +87,31 @@ we can also tell our grid items to distribute the remaining space disproportiona
 /* You may have noticed at this point that when you resize the grid as large as possible there is no limit to how large the grid items will become. there's a distinct "smallest" size either the <p> or img element can be without overflowing. this breakpoint is the item's min-content value. this css keyword is very userful,
 https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/min-content
 */
+
+/* Minimum and maximum track sizes: min() and max()
+its much better for you to explicitly decide as a developer how small and large your content should be, even in the most extreme situations...
+min() will return the smallest of all the values passed in.
+max() will return the largest..
+*/
+
+/* Examples  */
+.example-min-max {
+  grid-template-rows: repeat(2, min(100px, 200px, 300px, 400px, 500px));
+  grid-template-columns: repeat(5, max(100px, 200px, 300px, 400px, 500px));
+}
+/* 
+Of course, it’s silly to give these functions static units because the calculation is meaningless: the smallest or largest value will always be returned. In the above example,
+
+. But when we provide a dynamic value as one of these arguments, we unlock the real potential of these functions, especially in the context of Grid:
+*/
+
+.example-min-max {
+  /* Recommanded */
+  grid-template-rows: repeat(2, min(200px, 50%));
+  grid-template-columns: repeat(5, max(120px, 15%));
+}
+/* 
+in this case, the grid row size will be calculated from the values 200px and 50% grid container's height. in realtime the browser will compare both of these values and apply whichever is smallest to the size of our grid.
+
+Conversely, the grid column size will be calculated based on the larger of the two values 120px and 15% of the grid container’s width. In doing so, we are essentially setting a minimum width of our grid column size at 120px.
+*/
