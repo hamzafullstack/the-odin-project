@@ -76,3 +76,14 @@ we can also tell our grid items to distribute the remaining space disproportiona
     grid-template-rows: repeat(2, 1fr);
     grid-template-columns: repeat(2, 2fr) repeat(3, 1fr);
 }
+
+/* we can also define repeat() with old ways like repeat(5, 150px); */
+
+.example-grid {
+   grid-template-rows: repeat(2, 1fr);
+   grid-template-columns: repeat(2, 125px) repeat(3, 1fr);
+}
+
+/* You may have noticed at this point that when you resize the grid as large as possible there is no limit to how large the grid items will become. there's a distinct "smallest" size either the <p> or img element can be without overflowing. this breakpoint is the item's min-content value. this css keyword is very userful,
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/min-content
+*/
