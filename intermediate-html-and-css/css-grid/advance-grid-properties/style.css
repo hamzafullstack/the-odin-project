@@ -175,3 +175,15 @@ will render with a width equal to 80% of it's parent's width. unless that number
 
 using clamp and minmax() are fantastic method for making grid more responsive while ensuring we dont hit critical breakpoints that make our website look bad.
 */
+
+/* auto-fit and auto-fill
+These two values are actually a part of the repeat() function specification, their usefulness is not apparent untill after you understand the minmax() function. 
+https://www.w3.org/TR/css-grid-1/#auto-repeat
+According to the w3.org both of these functions will return the largest possible positive integer without the grid items overflowing their container.
+*/
+.example {
+  display: grid;
+  width: 1000px;
+  grid-template-columns: repeat(auto-fit, 200px);
+}
+/* The real magic of auto-fit and auto-fill comes when we incorporate minmax() into the equation. with minmax() we can tell our grid that we want to have as many columns as possible, using the constraints of our minmax() function determine each column's size. */
