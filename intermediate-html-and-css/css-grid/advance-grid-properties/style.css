@@ -206,3 +206,10 @@ when the grid is expanded to a size where another grid item could fit, but there
   grid-template-rows: repeat(2, 1fr);
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 }
+
+/* Assignments
+https://css-tricks.com/complete-guide-css-grid-layout/
+https://cssgridgarden.com/
+https://github.com/TheOdinProject/css-exercises/tree/main/intermediate-html-css/advanced-grid
+*/
+
