@@ -186,4 +186,13 @@ According to the w3.org both of these functions will return the largest possible
   width: 1000px;
   grid-template-columns: repeat(auto-fit, 200px);
 }
-/* The real magic of auto-fit and auto-fill comes when we incorporate minmax() into the equation. with minmax() we can tell our grid that we want to have as many columns as possible, using the constraints of our minmax() function determine each column's size. */
+/* The real magic of auto-fit and auto-fill comes when we incorporate minmax() into the equation. with minmax() we can tell our grid that we want to have as many columns as possible, using the constraints of our minmax() function determine each column's size. 
+
+remember that auto-fit will return the highest positive integer without overflowing the grid. so the first browser has to know the width of the grid's content box..
+*/
+
+.example {
+   grid-template-rows: repeat(2, 1fr);
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+}
