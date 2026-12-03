@@ -195,4 +195,14 @@ remember that auto-fit will return the highest positive integer without overflow
    grid-template-rows: repeat(2, 1fr);
    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }
+
+/* what about auto-fill?
+in most cases, auto-fill is going to work exactly the same way as auto-fit the difference is only noticeable when there are fewer items than can be fill up the entirety of the grid row once..
+
+when the grid is expanded to a size where another grid item could fit, but there aren't any left.
+*/
+
+.example {
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 }
