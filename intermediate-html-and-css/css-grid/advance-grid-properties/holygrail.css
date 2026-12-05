@@ -22,3 +22,11 @@
     text-align: center;
     font-weight: bold;
 }
+.article {
+    grid-row: 3 / 4;
+    grid-column: 2 / 3;
+    background-color: #0D9488;
+    color: white;
+    text-align: center;
+    line-height: 1.5;
+}
