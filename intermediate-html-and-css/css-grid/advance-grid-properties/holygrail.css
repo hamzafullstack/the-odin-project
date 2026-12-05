@@ -30,3 +30,11 @@
     text-align: center;
     line-height: 1.5;
 }
+.sidebar {
+    grid-row: 2 / 4;
+    grid-column: 1 / 2;
+    background-color: #1E293B;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
