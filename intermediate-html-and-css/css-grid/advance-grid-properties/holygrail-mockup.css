@@ -64,3 +64,16 @@ ul {
     grid-template-columns: repeat(3, 1fr);
     justify-items: center;
 }
+/* sidebar inner grid */
+.sidebar {
+    display: grid;
+    align-items: center;
+    background-color: #b90c0c;
+    justify-items: center;
+}
+.sidebar .photo {
+    background-color: white;
+    padding: 55px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
