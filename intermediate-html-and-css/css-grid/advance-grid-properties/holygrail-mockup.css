@@ -9,7 +9,7 @@ html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockq
 .container {
     display: grid;
     grid-template-columns: 1fr 4fr;
-    grid-template-rows: minmax(60px, auto) minmax(40px, auto) 3fr 1fr;
+    grid-template-rows: minmax(60px, auto) minmax(40px, auto) 3fr minmax(60px, auto);
 }
 .header {
     grid-column: 1 / 3;
@@ -109,4 +109,12 @@ ul {
 .article .title {
     font-weight: bold;
     margin-bottom: 10px;
+}
+/* footer inner grid  */
+.footer {
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    background-color: #323b46;
+    color: white;
 }
