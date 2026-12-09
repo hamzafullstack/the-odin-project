@@ -103,4 +103,10 @@ ul {
     padding: 1rem;
     place-items: center;
     align-items: center;
+    /* border-radius: 10px; */
+    line-height: 1.45;
+}
+.article .title {
+    font-weight: bold;
+    margin-bottom: 10px;
 }
