@@ -67,13 +67,25 @@ ul {
 /* sidebar inner grid */
 .sidebar {
     display: grid;
-    align-items: center;
+    /* align-items: center; */
     background-color: #b90c0c;
-    justify-items: center;
+    gap: 50px;
+    padding: 10px;
 }
 .sidebar .photo {
     background-color: white;
-    padding: 55px;
+    /* padding: 55px; */
+    padding: 1rem;
     border-radius: 10px;
     box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+.sidebar .side-content {
+    background-color: white;
+    padding: 1rem;
+}
+.sidebar > * {
+    display: grid;
+    place-items: center;
+    align-items: center;
+    /* width: 100%; */
 }
