@@ -89,3 +89,18 @@ ul {
     align-items: center;
     /* width: 100%; */
 }
+/* Article inner grid */
+.article {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    background-color: #bccbde;
+    padding: 10px;
+    gap: 10px;
+}
+.article .card {
+    display: grid;
+    background-color: white;
+    padding: 10px;
+    place-items: center;
+    align-items: center;
+}
