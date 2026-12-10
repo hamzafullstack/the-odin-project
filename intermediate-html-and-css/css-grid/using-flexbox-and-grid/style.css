@@ -8,3 +8,15 @@ in content first design, you begin with the clarity of how the content should be
 
 in layout first design, you decide how you want the pieces arranged, then fill in the content. that is when grid shines. defining grid row and column tracks gives you full control of layout..
 */
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+.child {
+  min-height: 100px;
+  background: pink;
+}
+
+/* it works and looks absolutely beautiful! but somewhere its laks, if controlling the layout isnt our priority, flexbox is more intuitive and fit for the task. */
