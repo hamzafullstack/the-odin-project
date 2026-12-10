@@ -1,5 +1,10 @@
 /* using Flexbox and grid
 grid and flexbox are complementary tools that can work togather, and each has its own place in the world of CSS.
+*/
 
+/* Content first vs layout first design
+A way to decide between grid and flexbox is to consider if your design starts from the content  or from the layout?
+in content first design, you begin with the clarity of how the content should be, and the layout follows. this is a great opportunity to use flexbox, its flexible nature give you control of the behavior of items through logical rules..
 
+in layout first design, you decide how you want the pieces arranged, then fill in the content. that is when grid shines. defining grid row and column tracks gives you full control of layout..
 */
