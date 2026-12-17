@@ -84,3 +84,7 @@ const myCar = {
     // ...anyother methods.
 };
 console.log(myCar.getSummmary());
+
+// Arrow function and this keyword..
+// The this keyword behaves differently inside arrow functions compared to traditional function expressions,(which includes the shorthand syntax).
+// this keyword can be used to read and assign properties of an object in exactly the same way you would for any other variable that points o an object.
