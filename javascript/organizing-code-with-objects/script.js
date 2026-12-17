@@ -135,3 +135,17 @@ console.log(rps.computerScore); // 0
 out in the wild, you may see code with object properties that start with _ e.g _someProperty_ this is purely a developer convention that indicates the property is intended to be "PRIVATE". A private propety is one that's only meant internal use and not meant to be read or called outside of the object itself.(such as helper methods).
 javascript does not actually have the concept of real private properties for objects, atleast not for object literals. developers historically would add a leading _ to indicate a property should be treated as if it was private...
 */
+
+// Object as machines.
+/*
+we can use objects represent not just physical things but conceptual things too. such as the Game RPS.. objects can be used to represent almost anything you can think of.
+
+an object that manages other objects, such as an inventory object that contains item objects in an array,
+an object that can listen for events that happen and respond appropriately think of .addEventListener on DOM elements.
+list is very long...
+
+one way you might conceptualize these objects though might be to imagine them as little machines you are making out of code...
+
+etc etc...
+objects can be used to represent almost anything you can think of, the limit is your imagination.!
+*/
