@@ -83,3 +83,4 @@ const myCar = {
     },
     // ...anyother methods.
 };
+console.log(myCar.getSummmary());
