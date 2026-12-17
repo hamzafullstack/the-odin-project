@@ -46,3 +46,40 @@ function gameOver(winningPlayer) {
     console.log(`${winningPlayer.name} (${winningPlayer.marker}) is the winner`)
 }
 // objects are useful and very like swiss army tool..
+
+// Objects as a design pattern
+/*
+The Grouping power of objects isnot just useful for organizing data, its useful for organizing functionality as well. using objects for this purpose is one of the core tenets of object oriented programming (OOP).
+we are not limited to storing data in objects, we can store logic aswell via methods. which are just functions that are part of an object, then use those methods to interact with the data...
+
+--> nearly anything you can think about can be described as an object. to do so, all you have to ask yourself what properties (physical or conceptual) does my things have? and how can i interact with it.. the properties or attributes of a thing are expressed as properties. 
+*/
+
+// Example :
+const car = {
+    make: 'Toyota',
+    model: 'Camry - Hybird',
+    year: '2024',
+    color: 'silver',
+    priceAED: 120000,
+};
+// You may wnat to have ability to apply a discount to car, or get a summary of all of the details in one go.. this keyword is useful in objects this keyword is used to refer to the object a particular method is called from,
+
+const myCar = {
+    make: 'Suzuki',
+    model: 'Alto',
+    year: 2025,
+    color: 'White',
+    pricePKR: 3500000,
+
+    // a method is just a function assigned to a property
+    applyDiscount: function(discountPercentage) {
+        const multiplier = 1 - discountPercentage / 100;
+        this.pricePKR *= multiplier;
+    },
+    // shorthand way to add a method to an object literal
+    getSummmary() {
+        return `${this.year} ${this.make} ${this.model} in ${this.color}, price at ${this.pricePKR} (PKR).`
+    },
+    // ...anyother methods.
+};
