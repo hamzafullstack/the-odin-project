@@ -88,3 +88,44 @@ console.log(myCar.getSummmary());
 // Arrow function and this keyword..
 // The this keyword behaves differently inside arrow functions compared to traditional function expressions,(which includes the shorthand syntax).
 // this keyword can be used to read and assign properties of an object in exactly the same way you would for any other variable that points o an object.
+
+// object for more abstract concepts 
+/*
+since we have already explored rock paper scissors in foundations, lets use that example.
+
+*/
+const rps_demo = {
+  playerScore: 0,
+  computerScore: 0,
+  playRound(playerChoice) {
+    // code to play the round, update score if needed, then return the result
+  },
+};
+// And if we fleshed it out, our object may come out to look something like this:
+const rps = {
+  playerScore: 0,
+  computerScore: 0,
+  playRound(playerChoice) {
+    // code to play the round, update score if needed, then return the result
+  },
+  getWinningPlayer() {
+    // return the player with the most points ("player", "computer", or "tie")
+  },
+  reset() {
+    // reset both players' scores to 0
+  },
+};
+// Let’s play a bit and see who’s in the lead!
+rps.playRound("rock"); // returns "player" because we're awesome at RPS
+console.log(rps.playerScore); // 1 - we won and so our score increased
+
+rps.playRound("rock"); // returns "computer" because... luck...
+console.log(rps.computerScore); // 1
+
+rps.playRound("scissors"); // returns "player" because we're awesome at RPS (again)
+console.log(rps.playerScore); // 2
+console.log(rps.getWinningPlayer()); // "player" since we're 2-1 up
+// We’ve had enough fun for a day so let’s reset everything for the next person.
+rps.reset();
+console.log(rps.playerScore); // 0
+console.log(rps.computerScore); // 0
