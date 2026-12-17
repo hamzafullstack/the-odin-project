@@ -129,3 +129,9 @@ console.log(rps.getWinningPlayer()); // "player" since we're 2-1 up
 rps.reset();
 console.log(rps.playerScore); // 0
 console.log(rps.computerScore); // 0
+
+// underscore properties..
+/*
+out in the wild, you may see code with object properties that start with _ e.g _someProperty_ this is purely a developer convention that indicates the property is intended to be "PRIVATE". A private propety is one that's only meant internal use and not meant to be read or called outside of the object itself.(such as helper methods).
+javascript does not actually have the concept of real private properties for objects, atleast not for object literals. developers historically would add a leading _ to indicate a property should be treated as if it was private...
+*/
