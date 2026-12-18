@@ -28,3 +28,20 @@ const player1 = new players('Zahid', 'O');
 const player2 = new players('Kashif', 'X');
 player1.sayName(); //zahid
 player2.sayName(); //Kashif
+
+// Safeguarding constructors.
+/* 
+since constructors can be called without using new by mistake, which would cause "hard to track" errors as it won't do all the new object and this binding stuff we should safeguard them...
+
+you can use the new.target meta-property like this which will through an error if player is called without new::::
+*/
+function Playertest(name, marker) {
+  if (!new.target) {
+    throw Error("You must use the 'new' operator to call the constructor");
+  }
+  this.name = name;
+  this.marker = marker;
+  this.sayName = function() {
+    console.log(this.name);
+  };
+}
