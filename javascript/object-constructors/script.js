@@ -3,3 +3,28 @@
 now we know how to organize data functionality using objects,, 
 its important to learn some strategies for creating duplicates (often called instances) of objects, and using existing types of objects as a base for creating new ones through inheritance..
 */
+
+// Object constructors.
+// manually typing out the content of all of our objects with object literals is not always feasible... when you have a specific type of object that you need to make multiple of, a better way to create them is using an object constructor, which is really just a function..
+function Player(name, marker) {
+    this.name = name;
+    this.marker = marker;
+}
+// the only difference is that you use it by calling the function with the keyword new:
+const player = new Player('Hamza', 'X');
+console.log(player.name);
+/*
+when we call a function with "new" keyword its creates a new object, makes "this" inside the function refer to that object, and makes that object inherit from the function's .prototype property. even without the return..
+just like with objects created using the object literal method, you can add functions to the object...
+*/
+function players(name, marker) {
+    this.name = name;
+    this.marker = marker;
+    this.sayName = function() {
+        console.log(this.name);
+    };
+}
+const player1 = new players('Zahid', 'O');
+const player2 = new players('Kashif', 'X');
+player1.sayName(); //zahid
+player2.sayName(); //Kashif
