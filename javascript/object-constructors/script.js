@@ -74,3 +74,9 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 3: …that the original object inherits from, and has access to all of its [[Prototype]]’s methods and properties:
 */
+
+// .__proto__ 
+/*
+in some docs or codebases, you may see .__proto__ being used on an object toget or set it's [[prototype]] instead of using object.getPrototypeOf() or Object.setPrototypeOf() this is due to historical reasons .__proto__ is a non-standard and deprecated approach so its not recommended to use it access an object's [[prototype]].
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/proto
+*/
