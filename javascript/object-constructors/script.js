@@ -45,3 +45,7 @@ function Playertest(name, marker) {
     console.log(this.name);
   };
 }
+// console.log vs return.
+/*
+console.log for example and demonstration, generally more sensible to make them return values..
+*/
