@@ -141,3 +141,10 @@ bestplayer2.sayName(); // Hello I'm Sobdar!
 
 bestplayer1.getMarker(); // My Marker is X
 bestplayer2.getMarker(); // My marker is O
+
+/* 
+Assignments
+https://www.digitalocean.com/community/tutorials/understanding-prototypes-and-inheritance-in-javascript
+https://javascript.info/prototype-inheritance
+https://www.javascripttutorial.net/javascript-this/
+*/
