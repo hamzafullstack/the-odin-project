@@ -57,3 +57,20 @@ In JavaScript, all objects can be linked to another object. which is called thei
 2 the [[prototype]] is another object.
 3 that the original object inherits from, and has access to all of its [[prototpe]]'s mehtod and properties..
 */
+
+// Accessing an object's [[prototype]].
+/*
+conceptually, you now might feel like you know, or at least have an idea of what a [[prototype]] of an object is..
+
+check
+*/
+Object.getPrototypeOf(player1) === Player.prototype; // returns true
+Object.getPrototypeOf(player2) === Player.prototype; // returns true
+/*
+1: All objects in JavaScript have a [[Prototype]].
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getPrototypeOf
+
+2: The [[Prototype]] is another object…
+
+3: …that the original object inherits from, and has access to all of its [[Prototype]]’s methods and properties:
+*/
