@@ -80,3 +80,8 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 in some docs or codebases, you may see .__proto__ being used on an object toget or set it's [[prototype]] instead of using object.getPrototypeOf() or Object.setPrototypeOf() this is due to historical reasons .__proto__ is a non-standard and deprecated approach so its not recommended to use it access an object's [[prototype]].
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/proto
 */
+
+// Object.getPrototypeOf() vs prototype.
+/*
+.prototype is a property of functions that determines what a new object instance's [[prototype]] will be set to when the function is called with new. .prototype is not for accessing an object's [[prototype]] - that's what Object.getPrototypeOf() is for..
+*/
