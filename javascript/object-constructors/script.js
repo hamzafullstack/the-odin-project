@@ -85,3 +85,26 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 /*
 .prototype is a property of functions that determines what a new object instance's [[prototype]] will be set to when the function is called with new. .prototype is not for accessing an object's [[prototype]] - that's what Object.getPrototypeOf() is for..
 */
+
+// Prototypal inheritance.
+/*
+1: we can define properties and functons common among all objects on a prototype to save memory.. 
+2:allow multiple object to share and reuse behavior through javascript's prototypal inheritance mechanism, such as allowing player1 and player2 to access function like .sayhello define on player.prototype.
+*/
+Object.getPrototypeOf(Player.prototype) === Object.prototype;
+player1.valueOf();
+
+// what is this .valueOf function, and where did it come from if we did not define it? 
+// it comes as a result of Object.getPrototypeOf(Player.prototype) having the value of object.prototype! this means that player.prototype is inheriting from object.prototype.
+
+player1.hasOwnProperty("valueOf"); // false
+Object.prototype.hasOwnProperty("valueOf"); // true
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty
+/* The hasOwnProperty() method of Object instances returns a boolean indicating whether this object has the specified property as its own property (as opposed to inheriting it). -MDN-Docs. */
+Object.prototype.hasOwnProperty("hasOwnProperty"); // true
+/* 
+Note:
+
+Every prototype object inherits from Object.prototype by default, whether directly or indirectly.
+An object’s Object.getPrototypeOf() value can only be one value (an object cannot have multiple [[Prototype]]s).
+*/
