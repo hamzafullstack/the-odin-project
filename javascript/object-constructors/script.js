@@ -108,3 +108,36 @@ Note:
 Every prototype object inherits from Object.prototype by default, whether directly or indirectly.
 An object’s Object.getPrototypeOf() value can only be one value (an object cannot have multiple [[Prototype]]s).
 */
+
+
+// Recommanded method of prototypal inheritanc
+/*
+we use Object.getPropertyOf() to get view the [[prototype]] of an Object.
+we can ue Object.setPrototypeOf() to set or mutate it.
+*/
+function Person(name) {
+  this.name;
+}
+Person.prototype.sayName = function() {
+  console.log(`Hello, I'm ${this.name}!`);
+}
+function BestPlayer(name, marker) {
+  this.name = name;
+  this.marker = marker;
+}
+BestPlayer.prototype.getMarker = function() {
+  console.log(`My marker is ${this.marker}`);
+};
+Object.getPrototypeOf(BestPlayer.prototype); // returns Object.prototype
+// Now make `Player` objects inherit from `Person`
+Object.setPrototypeOf(BestPlayer.prototype, Person.prototype);
+Object.getPrototypeOf(BestPlayer.prototype); // returns Person.prototype
+
+const bestplayer1 = new BestPlayer('Shoaib', 'X'); // Hello I'm Shoaib!
+const bestplayer2 = new BestPlayer('Sobdar', 'O');
+
+bestplayer1.sayName(); // Hello I am Shoaib!
+bestplayer2.sayName(); // Hello I'm Sobdar!
+
+bestplayer1.getMarker(); // My Marker is X
+bestplayer2.getMarker(); // My marker is O
