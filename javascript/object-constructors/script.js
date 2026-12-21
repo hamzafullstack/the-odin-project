@@ -49,3 +49,11 @@ function Playertest(name, marker) {
 /*
 console.log for example and demonstration, generally more sensible to make them return values..
 */
+
+// The Prototype.
+/*
+In JavaScript, all objects can be linked to another object. which is called their prototype(also known as its [[prototype]]). if a property or method is not found on the object itself, javascrtipt looks for it in the [[prototype]].
+1 all objects in javascript have a [[prototype]].
+2 the [[prototype]] is another object.
+3 that the original object inherits from, and has access to all of its [[prototpe]]'s mehtod and properties..
+*/
