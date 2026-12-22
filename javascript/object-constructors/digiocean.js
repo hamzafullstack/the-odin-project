@@ -140,3 +140,9 @@ Object.setPrototypeOf(Healer.prototype, Hero.prototype);
 
 // Now we can successfully use prototype methods from Hero on an instance of a Warrior or Healer.
 hero2.greet();
+
+// conclusion:
+/* 
+JavaScript is a prototype based language, and functions differently than the traditional class-based paradigm that many other Object-oriented languages use...
+
+*/
