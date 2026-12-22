@@ -13,3 +13,17 @@ When we read a property from object, and it’s missing, JavaScript automaticall
 
 The property [[Prototype]] is internal and hidden, but there are many ways to set it.
 */
+const animal = {
+    eat: true
+};
+const rabbit = {
+    jump: true
+};
+rabbit.__proto__ = animal; // sets rabbit.[[Prototype]] = animal.
+console.log(rabbit.eat); // true.
+console.log(rabbit.jump); // true.
+// The line (.__proto__) sets animal to be the prototype of rabbit.
+/* Javascript follows the [[prototype]] reference and find it in animal - (look from the bottom up.) 
+
+we can say that "animal" is the prototype of rabbit, or "rabbit" prototypically inherits from "animal".
+*/
