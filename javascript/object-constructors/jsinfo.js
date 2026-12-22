@@ -27,3 +27,18 @@ console.log(rabbit.jump); // true.
 
 we can say that "animal" is the prototype of rabbit, or "rabbit" prototypically inherits from "animal".
 */
+
+// another prototype example
+const animals = {
+    eats: true,
+    walk() {
+        console.log('Animals walk');
+    }
+};
+let kangroo = {
+    jumps: true,
+    __proto__: animals
+};
+
+// walk is taken from the prototype
+kangroo.walk(); // Animals walk.
