@@ -145,4 +145,6 @@ hero2.greet();
 /* 
 JavaScript is a prototype based language, and functions differently than the traditional class-based paradigm that many other Object-oriented languages use...
 
+
+https://www.digitalocean.com/community/tutorials/understanding-prototypes-and-inheritance-in-javascript
 */
