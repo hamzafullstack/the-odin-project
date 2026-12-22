@@ -42,3 +42,25 @@ let kangroo = {
 
 // walk is taken from the prototype
 kangroo.walk(); // Animals walk.
+
+// The prototype chain can be longer.
+const bird = {
+    eats: true,
+    fly() {
+        console.log('bird fly');
+    }
+};
+
+const eagle = {
+    jumps: true,
+    __proto__: bird
+};
+
+const longWings = {
+    wingsLength: 10,
+    __proto__: eagle
+};
+
+// fly is taken from the prototype chain
+longWings.fly(); // bird fly.
+console.log(longWings.jumps); // true (from eagle).
