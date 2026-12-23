@@ -64,3 +64,4 @@ const longWings = {
 // fly is taken from the prototype chain
 longWings.fly(); // bird fly.
 console.log(longWings.jumps); // true (from eagle).
+// there are only two limitations: the reference can't go in circle. the value of __proto__ can be either an object or null. other types are ignored..
