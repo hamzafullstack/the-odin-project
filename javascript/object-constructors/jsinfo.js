@@ -142,3 +142,25 @@ console.log(shopKeeper.is9Pm); // true
 console.log(shop.is9Pm); // undefined.
 // As a result, methods are shared, but the object state is not.
 
+// for ...in loop
+/* 
+The for in loop iterates over inherited properties too...
+*/
+
+const nawaz = {
+    ride: true
+};
+const murad = {
+    drive: true,
+    __proto__: nawaz
+};
+
+// Object.Keys only returns own keys...
+console.log(Object.keys(murad)); // drive.
+
+// for...in loops over both own and inherited keys.
+for(let prop in murad) console.log(prop); // drive, then ride.
+/* 
+in case we do like to exclude inherited properties, there's a built-in method Object.prototype.hasOwnProperty()
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty
+*/
