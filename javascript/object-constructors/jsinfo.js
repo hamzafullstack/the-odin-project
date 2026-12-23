@@ -112,3 +112,33 @@ admin.fullName = 'Zahid Baloch';
 console.log(admin.fullName); // Zahid Baloch, state of admin modified.
 console.log(user.fullName); // Kashif Baloch, State of user protected...
 
+// the value of 'this' keyword
+/* 
+the this isnot affected by prototypes at all.
+no matter where the method is found: in an object, prototype or method call, this is always the object before the dot..
+So, the setter call admin.fullName= uses admin as this, not user.
+ when the inheriting objects run the inherited methods, they will modify only their own states, not the state of the big object.
+*/
+
+const shop = {
+    open() {
+        if(!this.is9Pm) {
+            console.log(`It's Open`);
+        }
+    },
+    closed() {
+        this.is9Pm = true;
+    }
+};
+const shopKeeper = {
+    name: "Muhammed Murad",
+    __proto__: shop
+};
+
+// modifies shopKeeper.is9Pm
+shopKeeper.closed();
+
+console.log(shopKeeper.is9Pm); // true
+console.log(shop.is9Pm); // undefined.
+// As a result, methods are shared, but the object state is not.
+
