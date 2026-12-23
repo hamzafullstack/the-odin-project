@@ -89,3 +89,26 @@ ali.run = function() {
 ali.run(); // Ali! runs like an athlete
 // from now on ali.run() call finds the method immediately in the object and executes it without using the prototype.. accessor properties are an exception.
 
+// another prototype example.
+let user = {
+    name: 'Kashif',
+    surname: 'Baloch',
+    
+    set fullName(value) {
+        [this.name, this.surname] = value.split(' ');
+    },
+    get fullName() {
+        return `${this.name} ${this.surname}`;
+    }
+};
+
+let admin = {
+    __proto__: user,
+    isAdmin: true
+};
+console.log(admin.fullName); // Kashif Baloch
+// setter triggers!
+admin.fullName = 'Zahid Baloch'; 
+console.log(admin.fullName); // Zahid Baloch, state of admin modified.
+console.log(user.fullName); // Kashif Baloch, State of user protected...
+
