@@ -70,3 +70,22 @@ console.log(longWings.jumps); // true (from eagle).
 the __proto__ property is a bit outdated. it exists for historical reasons, modern javascript suggests that we should use Object.getPrototypeOf() / Object.setPrototypeOf()
 
 */
+
+// Writing doesn't use prototype.
+// The prototype is only used for reading properties.
+const human = {
+    eats: true,
+    run() {
+        // This method won't works be used by ali.
+        console.log('Ali runs like your a turtle');
+    }
+};
+const ali = {
+    __proto__: human
+};
+ali.run = function() {
+    console.log('Ali! runs like an athlete');
+};
+ali.run(); // Ali! runs like an athlete
+// from now on ali.run() call finds the method immediately in the object and executes it without using the prototype.. accessor properties are an exception.
+
