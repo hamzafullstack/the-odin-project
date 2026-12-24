@@ -187,3 +187,9 @@ Object.hasOwnProperty(Key) is a built in method,
 its not enumerable, just like all other properties of object.prototype. it has enumerable: false flag..
 for ...in only lists enumerable properties.
 */
+
+/* Almost all other key/value-getting methods ignore inherited properties.
+almost all other key/value-getting methods such as object.keys, object.values, and so on ignore inherited properties.
+
+the only operate on the object itself. properties from the prototype are not taken into account.
+*/
