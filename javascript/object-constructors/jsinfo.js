@@ -164,3 +164,26 @@ for(let prop in murad) console.log(prop); // drive, then ride.
 in case we do like to exclude inherited properties, there's a built-in method Object.prototype.hasOwnProperty()
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty
 */
+
+
+// Object.hasOwnProperty(Key)
+const person = {
+    eats: true
+};
+const Muzammil = {
+    jumps: true,
+    __proto__: person
+};
+for(let Prop in Muzammil) {
+    let isOwn = Muzammil.hasOwnProperty(Prop);
+    if(isOwn) {
+        console.log(`Our: ${Prop}`); // Our: jumps.
+    }else {
+        console.log(`Inherited: ${Prop}`); // inherited: eats.
+    }
+}
+/* 
+Object.hasOwnProperty(Key) is a built in method,
+its not enumerable, just like all other properties of object.prototype. it has enumerable: false flag..
+for ...in only lists enumerable properties.
+*/
