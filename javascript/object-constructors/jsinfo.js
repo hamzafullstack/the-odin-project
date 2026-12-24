@@ -193,3 +193,11 @@ almost all other key/value-getting methods such as object.keys, object.values, a
 
 the only operate on the object itself. properties from the prototype are not taken into account.
 */
+
+// Summary:
+/* 
+In JavaScript, all objects have a hidden [[prototype]] property that's either another object or null.
+we can use obj.__proto__ to access it (but not recommanded).
+The object referenced by [[prototype]] is called a prototype.
+
+*/
